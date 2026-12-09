@@ -1,0 +1,26 @@
+# props4kalyeah
+
+Stylized 3D props, wearables, and weapons for **KALYEAH!** (Bright Clean Toon art direction, `1 BU = 1.0 m`, LOD0/LOD1/LOD2 game-ready pipeline).
+
+## Target Triangle & Texture Budgets
+
+| Category | Tier | LOD0 Target Tris | Default Texture Res |
+| :--- | :--- | :---: | :---: |
+| **Wearables** *(hats, masks, goggles, bags, wrist/waist gear)* | Small | 800 – 1,500 | 1024×1024 |
+| | Medium | 1,500 – 3,500 | 1024×1024 |
+| | Large Hero | 3,500 – 6,000 | 2048×2048 |
+| **Weapons** *(primary, melee, throwables)* | Throwable / Simple | 1,000 – 2,500 | 1024×1024 |
+| | Standard Handheld | 2,500 – 5,000 | 1024×1024 / 2048×2048 |
+| | Hero Articulated | 5,000 – 10,000 | 2048×2048 |
+| **General / Skill / Deployable Props** | Small / Clutter | 300 – 1,000 | 1024×1024 |
+| | Standard | 1,500 – 4,000 | 1024×1024 |
+| | Hero Deployable | 4,000 – 8,000 | 2048×2048 |
+
+- **LOD Chain:** `LOD0` (100%) / `LOD1` (~50%) / `LOD2` (~25%)
+- **Per-Prop Package:** `.blend` scene, `.glb` (embedded PBR textures), `.fbx`, `textures/` (PBR maps), and `1280×1280` hero render.
+
+## Prop Catalog
+
+| Prop | Category / Tier | LOD0 Tris | LOD1 / LOD2 | Textures | Preview |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| [`stylized_slingshot`](stylized_slingshot/) | Weapon · Standard Handheld (*Tirador*) | 3,496 | 1,748 / 874 | 2048×2048 PBR | ![Stylized Slingshot](stylized_slingshot/08_hero_final_1280.png) |
