@@ -25,3 +25,4 @@ Stylized 3D props, wearables, and weapons for **KALYEAH!** (Bright Clean Toon ar
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [`stylized_slingshot`](stylized_slingshot/) | Weapon · Standard Handheld (*Tirador*) | 3,496 | 1,748 / 874 | 2048×2048 PBR | ![Stylized Slingshot](stylized_slingshot/08_hero_final_1280.png) |
 | [`stylized_ammo_pouch`](stylized_ammo_pouch/) | Wearable · Medium (Waist Bullet Pouch) | 3,434 | 1,716 / 858 | 1024×1024 PBR | ![Stylized Ammo Pouch](stylized_ammo_pouch/08_hero_final_1280.png) |
+| [`magical_berry_bush`](magical_berry_bush/) | Hero Environment Prop (Okir Berry Bush) | 7,606 | 3,802 / 1,900 | 2048×2048 PBR + Emissive | ![Magical Berry Bush](magical_berry_bush/08_hero_final_1280.png) |
